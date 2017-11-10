@@ -1,12 +1,12 @@
 # CS Basics
 ## Computer Architecture
-###Books
-###Videos
-###Other Resources
+### Books
+### Videos
+### Other Resources
 ## Operating Systems Concepts
-###Books
-###Videos
-###Other Resources
+### Books
+### Videos
+### Other Resources
 
 
 
