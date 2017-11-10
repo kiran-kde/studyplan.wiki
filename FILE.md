@@ -12,11 +12,11 @@
 ## Operating Systems Concepts
 ### Books
 * Operating Systems - Internals and Design Principles 7th
-the_design_of_the_unix_operating_system
+* The design of the Unix operating system
 ### Videos
 ### Other Resources
 
-## Programming Basics
+## Coding Basics
 ### Books
 * Write great code volume 2
 * Computer Systems - A Programmer's Perspective (2nd)
@@ -25,6 +25,9 @@ the_design_of_the_unix_operating_system
 
 
 # Programming
+## C
+## C++
+## Python
 # Algorithms and Data structures
 # Operating Systems Internals
 # Embedded Systems
