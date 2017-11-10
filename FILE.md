@@ -30,4 +30,7 @@ the_design_of_the_unix_operating_system
 # Embedded Systems
 # Flash Storage
 # Mathematics
+# Artificial Intelligence
+# Machine Learning
+# Deep Learning
 
