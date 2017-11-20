@@ -27,8 +27,9 @@
 # Programming
 ## C
 ### C Programming Language K-R
--Read thoroughly all the chapters
--Complete all the exercises- no excuses
+* Read thoroughly all the chapters
+* -Complete all the exercises- no excuses
+* Notes:- https://www.eskimo.com/~scs/cclass/krnotes/
 ## C++
 ## Python
 # Algorithms and Data structures
