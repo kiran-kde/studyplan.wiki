@@ -26,6 +26,9 @@
 
 # Programming
 ## C
+### C Programming Language K-R
+-Read thoroughly all the chapters
+-Complete all the exercises- no excuses
 ## C++
 ## Python
 # Algorithms and Data structures
