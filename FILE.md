@@ -25,6 +25,9 @@
 
 
 # Programming
+## Assembly
+### Intel x86: Architecture, Assembly, Applications: https://www.youtube.com/watch?v=H4Z0S9ZbC0g&list=PL038BE01D3BAEFDB0
+### http://blog.hit.edu.cn/jsx/upload/AT%EF%BC%86TAssemblyLanguage.pdf
 ## C
 ### C Programming Language K-R
 * Read thoroughly all the chapters
@@ -35,6 +38,7 @@
 # Algorithms and Data structures
 # Operating Systems Internals
 # Embedded Systems
+## UTAustinX: UT.6.10x :Embedded Systems - Shape The World: Microcontroller Input/output
 # Flash Storage
 # Mathematics
 ##https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-spring-2015/index.htm
