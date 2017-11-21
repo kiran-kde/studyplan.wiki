@@ -39,6 +39,7 @@
 # Operating Systems Internals
 # Embedded Systems
 ## UTAustinX: UT.6.10x :Embedded Systems - Shape The World: Microcontroller Input/output
+## https://www.linkedin.com/pulse/5-books-every-embedded-software-engineer-should-read-veerabahu?trk=pulse_spock-articles
 # Flash Storage
 # Mathematics
 ##https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-spring-2015/index.htm
