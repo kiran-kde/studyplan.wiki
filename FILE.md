@@ -26,8 +26,11 @@
 
 # Programming
 ## Assembly
+### **Intel x86 &x64**
 ### Intel x86: Architecture, Assembly, Applications: https://www.youtube.com/watch?v=H4Z0S9ZbC0g&list=PL038BE01D3BAEFDB0
 ### http://blog.hit.edu.cn/jsx/upload/AT%EF%BC%86TAssemblyLanguage.pdf
+### https://software.intel.com/en-us/articles/introduction-to-x64-assembly
+### **ARM**
 ## C
 ### C Programming Language K-R
 * Read thoroughly all the chapters
