@@ -36,6 +36,7 @@
 * Read thoroughly all the chapters
 * -Complete all the exercises- no excuses
 * Notes:- https://www.eskimo.com/~scs/cclass/krnotes/
+* http://ee.hawaii.edu/~tep/EE160/Book/book.html
 ## C++
 ## Python
 # Algorithms and Data structures
@@ -48,5 +49,6 @@
 ##https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-spring-2015/index.htm
 # Artificial Intelligence
 # Machine Learning
+* http://muratbuffalo.blogspot.kr/2016/12/learning-machine-learning-beginners.html
 # Deep Learning
 
