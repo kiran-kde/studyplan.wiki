@@ -1,3 +1,18 @@
+**### Learn the Machine to teach**
+***
+
+
+* Understand the machine..(Hardware/How CPU and Memory works)
+
+* Learn the nerve system to reach to the brain (Learn the fundamentals of OS)
+
+* Learn the system language to communicate (C programming language/Python)
+
+* Learn the best methods of delivering tasks (algorithms and data structures
+
+* Then start teaching something you know (Machine learning and Deep learning)
+
+
 # CS Basics
 ## Computer Architecture
 ### Books
