@@ -40,6 +40,9 @@
 ## C++
 ## Python
 # Algorithms and Data structures
+### http://www.maths.qmul.ac.uk/~leonard/ambook.pdf
+### https://github.com/haseebr/competitive-programming/blob/master/Materials/Elementary%20Algorithms.pdf
+
 # Operating Systems Internals
 # Embedded Systems
 ## UTAustinX: UT.6.10x :Embedded Systems - Shape The World: Microcontroller Input/output
