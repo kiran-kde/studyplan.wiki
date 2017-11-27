@@ -64,6 +64,7 @@
 ## https://www.linkedin.com/pulse/5-books-every-embedded-software-engineer-should-read-veerabahu?trk=pulse_spock-articles
 # Flash Storage
 # Mathematics
+## https://www.quora.com/How-do-I-learn-mathematics-for-machine-learning
 ## https://towardsdatascience.com/the-mathematics-of-machine-learning-894f046c568
 ## https://www.mathsisfun.com/sets/domain-range-codomain.html
 ## http://mathworld.wolfram.com/
