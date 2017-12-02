@@ -52,6 +52,7 @@
 * -Complete all the exercises- no excuses
 * Notes:- https://www.eskimo.com/~scs/cclass/krnotes/
 * http://ee.hawaii.edu/~tep/EE160/Book/book.html
+* https://norasandler.com/2017/11/29/Write-a-Compiler.html
 ## C++
 ## Python
 # Algorithms and Data structures
